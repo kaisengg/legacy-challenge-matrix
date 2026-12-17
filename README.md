@@ -14,7 +14,7 @@ All data comes from the community-maintained Legacy Challenge sheets in the
 
 Credit for the archetype labels and match entry goes to the sheets' contributors.
 
-### Modern and Vintage
+### Modern, Vintage and Standard
 
 The sheets are usually uploaded a few days to a week after each challenge, not always in order. Until then, any
 challenge from the last 30 days without a sheet is filled from the Videre Project (below) with top-32 data
@@ -22,7 +22,7 @@ challenge from the last 30 days without a sheet is filled from the Videre Projec
 players, and Videre's deck names are translated to the sheets' names using players found in both sources. The page
 marks these challenges as provisional; each refresh rebuilds from the sheets first, so an uploaded sheet replaces them.
 
-Modern and Vintage have no such sheets, so their toggles use the [Videre Project](https://videreproject.com)'s
+Modern, Vintage and Standard have no such sheets, so their toggles use the [Videre Project](https://videreproject.com)'s
 public MTGO API ([open source](https://github.com/videre-project)) for every challenge since January 2024
 (Videre has no round-by-round data before that).
 MTGO publishes only the top 32 decklists, so deck-vs-deck cells count matches where both players finished top 32;
@@ -40,7 +40,8 @@ and labels goes to the Videre Project.
 
 1. restores previously downloaded sheets from the Actions cache,
 2. `python build_data.py` downloads only new sheets and rewrites `site/data.json`,
-3. `python build_videre.py vintage` and `... modern` rebuild `site/data-vintage.json` / `site/data-modern.json` from Videre,
+3. `python build_videre.py vintage`, `... modern` and `... standard` rebuild `site/data-vintage.json` / `site/data-modern.json` /
+   `site/data-standard.json` from Videre (a push that changes only files under `site/` skips steps 1-4),
 4. commits the refreshed data files,
 5. `python build_pages.py` wraps the page into `_site/` and deploys it to GitHub Pages.
 
@@ -54,7 +55,7 @@ and labels goes to the Videre Project.
 | `build_pages.py` | Builds the standalone `_site/` for GitHub Pages |
 | `server.py` | Drive and sheet access shared by the build; also runs a local live version (`python server.py`, then http://localhost:8765) |
 | `index.html` | The page for the local live version |
-| `site/data-vintage.json`, `site/data-modern.json` | Same packed format for Vintage / Modern (top-32 decklists only), plus final placings |
+| `site/data-vintage.json`, `site/data-modern.json`, `site/data-standard.json` | Same packed format for Vintage / Modern / Standard (top-32 decklists only), plus final placings |
 | `build_videre.py` | Downloads a format's challenges from the Videre API and packs `site/data-<format>.json` |
 | `classify.json` | Manual labels for Videre decks that only got a colour label |
 | `aliases.json` | Merge deck names that changed over time (e.g. `"Omni-Tell": "Omni-Show"`) |
@@ -65,6 +66,7 @@ and labels goes to the Videre Project.
 python build_data.py      # first run downloads ~650 sheets (a few minutes), later runs only new ones
 python build_videre.py vintage   # Vintage since 2024 from Videre (first run ~15 minutes)
 python build_videre.py modern    # Modern since 2024 (first run ~40 minutes)
+python build_videre.py standard  # Standard since 2024 (first run ~25 minutes)
 python build_pages.py
 python -m http.server 8770 --directory _site
 ```

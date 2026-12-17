@@ -66,8 +66,8 @@ jobs:
         continue-on-error: true
         run: python -u build_videre.py legacy --fill
 
-      # Vintage and Modern have no community sheets: top-32 data from the Videre Project's public API.
-      # If Videre is unreachable, the last committed site/data-vintage.json is deployed instead.
+      # Vintage, Modern and Standard have no community sheets: top-32 data from the Videre Project's public API.
+      # If Videre is unreachable, the last committed data files are deployed instead.
       - name: Rebuild Vintage data from Videre
         if: steps.scope.outputs.data == 'true'
         continue-on-error: true
@@ -77,6 +77,11 @@ jobs:
         if: steps.scope.outputs.data == 'true'
         continue-on-error: true
         run: python -u build_videre.py modern
+
+      - name: Rebuild Standard data from Videre
+        if: steps.scope.outputs.data == 'true'
+        continue-on-error: true
+        run: python -u build_videre.py standard
 
       # Saved even if a later step fails, so the next run does not start from scratch.
       - name: Save sheet cache
@@ -96,7 +101,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # the mtgo.com month indexes are tracked too; the build rewrites the current month, and
           # leaving that uncommitted makes the rebase below refuse to run
-          git add site/data.json site/data-vintage.json site/data-modern.json cache/videre/mtgo-index
+          git add site/data.json site/data-vintage.json site/data-modern.json site/data-standard.json cache/videre/mtgo-index
           if git diff --staged --quiet; then
             echo "No data changes."
             exit 0

@@ -1,4 +1,5 @@
 <title>Legacy Matchup Matrix</title>
+<meta name="claude:search" content="An interactive head-to-head matrix of deck win rates from MTGO Legacy, Modern, Vintage and Standard Challenges. Pick a format, a date range or recent challenges, then click a cell to see every match and player record. A colour-coded grid like a metagame matchup chart, with player and deck filters.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
@@ -170,6 +171,7 @@
     <button data-fmt="legacy">Legacy</button>
     <button data-fmt="modern">Modern</button>
     <button data-fmt="vintage">Vintage</button>
+    <button data-fmt="standard">Standard</button>
   </div>
   <p class="srcnote" id="srcNote" hidden></p>
 
@@ -310,6 +312,7 @@ const FORMATS = {
   legacy:  { label: "Legacy",  file: "data.json" },
   modern:  { label: "Modern",  file: "data-modern.json" },
   vintage: { label: "Vintage", file: "data-vintage.json" },
+  standard: { label: "Standard", file: "data-standard.json" },
 };
 state.fmt = FORMATS[store.get("lmm-format")] ? store.get("lmm-format") : "legacy";
 
@@ -381,7 +384,7 @@ function applyProvider(d) {
   const filled = videre ? [] : d.events.filter((e) => e.length > 7).map((e) => e[2]), gap = filled.length;
   $("srcNote").hidden = !videre && !gap;
   $("footGap").hidden = !gap;
-  const ex = { legacy: ["Cirxi", "Doomsday", "Dimir Tempo"], modern: ["a username", "Boros Energy", "Eldrazi Ramp"], vintage: ["a username", "Jewel Shops", "Raker Shops"] }[state.fmt] || ["a username", "a deck", "a deck"];
+  const ex = { legacy: ["Cirxi", "Doomsday", "Dimir Tempo"], modern: ["a username", "Boros Energy", "Eldrazi Ramp"], vintage: ["a username", "Jewel Shops", "Raker Shops"], standard: ["a username", "Azorius Momo", "4c Control"] }[state.fmt] || ["a username", "a deck", "a deck"];
   playerHint = ex[0] === "a username" ? "Type a username" : `Type a username, e.g. ${ex[0]}`;
   $("playerInput").placeholder = state.players.length ? "Add another player" : playerHint;
   $("focusInputR").placeholder = `Type a deck, e.g. ${ex[1]}`;
@@ -390,7 +393,8 @@ function applyProvider(d) {
     $("srcNote").innerHTML = `<b>Top 32 only.</b> ${f.label} data comes from the Videre Project’s MTGO records. MTGO publishes only the top 32 decklists of each challenge (events in early 2024 published more, and those are used too), ` +
       `so deck-vs-deck cells count matches where <b>both</b> decks are known. “Overall” counts every match a top-32 deck played, including wins and losses against players who missed the top 32 ` +
       `(shown in the last column, “${OUTSIDE}”), so it tends to sit above 50%. Meta share is the share of top-32 finishes. ` +
-      `Deck = Videre’s deck label, Archetype group = its archetype family.`;
+      `Deck = Videre’s deck label, Archetype group = its archetype family.` +
+      (state.fmt === "standard" ? ` Standard rotates every year, so a long date range mixes decks from before and after a rotation.` : "");
   } else if (gap) {
     const days = [...new Set(filled)].map((x) => { const [y, m, dd] = x.split("-").map(Number); return `${m}/${dd}`; }).join(", ");
     $("srcNote").innerHTML = `<b>${gap} provisional challenge${gap > 1 ? "s" : ""} (${days}).</b> These have no community sheet yet, so they ` +
