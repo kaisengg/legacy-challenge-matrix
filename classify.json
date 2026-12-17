@@ -156,5 +156,673 @@
     ],
     "decks": {},
     "rename": {}
+  },
+  "standard": {
+    "rules": [
+      {
+        "deck": "Izzet Mission",
+        "from": [
+          "UR"
+        ],
+        "all": [
+          "Long River's Pull",
+          "Flashback"
+        ]
+      },
+      {
+        "deck": "Selesnya Landfall",
+        "from": [
+          "WG"
+        ],
+        "all": [
+          "Mightform Harmonizer",
+          "Sheltered by Ghosts"
+        ]
+      },
+      {
+        "deck": "Naya Yuna",
+        "from": [
+          "WRG"
+        ],
+        "all": [
+          "Yuna, Hope of Spira",
+          "Fear of Missing Out"
+        ]
+      },
+      {
+        "deck": "Dimir Graveyard",
+        "from": [
+          "UB"
+        ],
+        "all": [
+          "Dark Matter Manipulator",
+          "Annul"
+        ]
+      },
+      {
+        "deck": "5c Airbending Combo",
+        "from": [
+          "WUBRG"
+        ],
+        "all": [
+          "Appa, Steadfast Guardian",
+          "South Pole Voyager"
+        ]
+      },
+      {
+        "deck": "Allies",
+        "from": [
+          "WUBG"
+        ],
+        "any": [
+          "Earth Kingdom Jailer"
+        ]
+      },
+      {
+        "deck": "Cascade",
+        "from": [
+          "WUBRG"
+        ],
+        "any": [
+          "Invasion of Alara"
+        ]
+      },
+      {
+        "deck": "Izzet Artifacts",
+        "from": [
+          "UR"
+        ],
+        "all": [
+          "Legion Extruder",
+          "Mazemind Tome"
+        ]
+      },
+      {
+        "deck": "Rakdos Viper",
+        "from": [
+          "BR"
+        ],
+        "all": [
+          "Braids, Arisen Nightmare",
+          "Greedy Freebooter"
+        ]
+      },
+      {
+        "deck": "Rakdos Sacrifice",
+        "from": [
+          "BR"
+        ],
+        "all": [
+          "Clockwork Percussionist",
+          "Sheoldred, the Apocalypse"
+        ]
+      },
+      {
+        "deck": "Orzhov Aristocrats",
+        "from": [
+          "WB"
+        ],
+        "any": [
+          "Syr Vondam, Sunstar Exemplar"
+        ]
+      },
+      {
+        "deck": "Golgari Insidious Roots",
+        "from": [
+          "BG"
+        ],
+        "all": [
+          "Dark Confidant",
+          "Ouroboroid"
+        ]
+      },
+      {
+        "deck": "Jeskai Oculus",
+        "from": [
+          "WUR"
+        ],
+        "all": [
+          "Helping Hand",
+          "Steamcore Scholar"
+        ]
+      },
+      {
+        "deck": "Golgari Midrange",
+        "from": [
+          "BG"
+        ],
+        "any": [
+          "Mosswood Dreadknight"
+        ]
+      },
+      {
+        "deck": "Bant Poison",
+        "from": [
+          "WUG"
+        ],
+        "any": [
+          "Venerated Rotpriest"
+        ]
+      },
+      {
+        "deck": "Simic Midrange",
+        "from": [
+          "UG"
+        ],
+        "any": [
+          "Genemorph Imago"
+        ]
+      },
+      {
+        "deck": "Domain",
+        "from": [
+          "WURG"
+        ],
+        "any": [
+          "Topiary Stomper"
+        ]
+      },
+      {
+        "deck": "Domain",
+        "from": [
+          "WUG"
+        ],
+        "any": [
+          "Topiary Stomper"
+        ]
+      },
+      {
+        "deck": "Izzet Lessons",
+        "from": [
+          "UR"
+        ],
+        "all": [
+          "Accumulate Wisdom",
+          "Artist's Talent"
+        ]
+      },
+      {
+        "deck": "Izzet Maestro",
+        "from": [
+          "UR"
+        ],
+        "any": [
+          "Rapturous Moment"
+        ]
+      },
+      {
+        "deck": "Izzet Spellementals",
+        "from": [
+          "UR"
+        ],
+        "all": [
+          "Hearth Elemental",
+          "Sunderflock"
+        ]
+      },
+      {
+        "deck": "Jeskai Control",
+        "from": [
+          "WUR"
+        ],
+        "any": [
+          "Shiko, Paragon of the Way"
+        ]
+      },
+      {
+        "deck": "Izzet Prowess",
+        "from": [
+          "UR"
+        ],
+        "any": [
+          "Drake Hatcher"
+        ]
+      },
+      {
+        "deck": "Azorius Omniscience Combo",
+        "from": [
+          "WU"
+        ],
+        "all": [
+          "Adarkar Wastes",
+          "Roiling Dragonstorm"
+        ]
+      },
+      {
+        "deck": "Gruul Leyline Aggro",
+        "from": [
+          "RG"
+        ],
+        "all": [
+          "Stadium Headliner",
+          "Questing Druid"
+        ]
+      },
+      {
+        "deck": "Izzet Aggro",
+        "from": [
+          "UR"
+        ],
+        "all": [
+          "Spell Pierce",
+          "Scalding Viper"
+        ]
+      },
+      {
+        "deck": "Gruul Ramp",
+        "from": [
+          "RG"
+        ],
+        "any": [
+          "Calamity, Galloping Inferno"
+        ]
+      },
+      {
+        "deck": "Golgari Ouroboroid",
+        "from": [
+          "BG"
+        ],
+        "all": [
+          "Gene Pollinator",
+          "Koh, the Face Stealer"
+        ]
+      },
+      {
+        "deck": "Rakdos Reanimator",
+        "from": [
+          "BR"
+        ],
+        "any": [
+          "Big Score"
+        ]
+      },
+      {
+        "deck": "Azorius Tempo",
+        "from": [
+          "WU"
+        ],
+        "any": [
+          "Monastery Mentor"
+        ]
+      },
+      {
+        "deck": "Rakdos Midrange",
+        "from": [
+          "BR"
+        ],
+        "any": [
+          "Geological Appraiser"
+        ]
+      },
+      {
+        "deck": "Sultai Reanimator",
+        "from": [
+          "UBG"
+        ],
+        "all": [
+          "Town Greeter",
+          "Soul-Guide Lantern"
+        ]
+      },
+      {
+        "deck": "Sultai Reanimator",
+        "from": [
+          "WUBRG"
+        ],
+        "all": [
+          "Town Greeter",
+          "Soul-Guide Lantern"
+        ]
+      },
+      {
+        "deck": "Azorius Momo",
+        "from": [
+          "WU"
+        ],
+        "any": [
+          "Springleaf Drum"
+        ]
+      },
+      {
+        "deck": "Azorius Aggro",
+        "from": [
+          "WU"
+        ],
+        "all": [
+          "Warden of the Inner Sky",
+          "Haliya, Guided by Light"
+        ]
+      },
+      {
+        "deck": "Mono-Red Aggro",
+        "from": [
+          "R"
+        ],
+        "any": [
+          "Magebane Lizard"
+        ]
+      },
+      {
+        "deck": "Mono-Green Landfall",
+        "from": [
+          "G"
+        ],
+        "any": [
+          "Sazh's Chocobo"
+        ]
+      },
+      {
+        "deck": "4c Legends",
+        "from": [
+          "UBRG"
+        ],
+        "any": [
+          "The Goose Mother"
+        ]
+      },
+      {
+        "deck": "Jund Sacrifice",
+        "from": [
+          "BRG"
+        ],
+        "any": [
+          "The Sackville-Bagginses"
+        ]
+      },
+      {
+        "deck": "Boros Token Control",
+        "from": [
+          "WR"
+        ],
+        "all": [
+          "Carrot Cake",
+          "Abrade"
+        ]
+      },
+      {
+        "deck": "Dimir Reanimator",
+        "from": [
+          "UB"
+        ],
+        "all": [
+          "Deceit",
+          "The Theorist, Jace Beleren"
+        ]
+      },
+      {
+        "deck": "Dimir Self-Bounce",
+        "from": [
+          "UB"
+        ],
+        "all": [
+          "Stormchaser's Talent",
+          "Sheoldred, the Apocalypse"
+        ]
+      },
+      {
+        "deck": "Esper Self-Bounce",
+        "from": [
+          "WUB"
+        ],
+        "any": [
+          "Fear of Isolation"
+        ]
+      },
+      {
+        "deck": "Boros Control",
+        "from": [
+          "WR"
+        ],
+        "all": [
+          "Day of Judgment",
+          "Saheeli's Lattice"
+        ]
+      },
+      {
+        "deck": "Selesnya Ouroboroid",
+        "from": [
+          "WG"
+        ],
+        "all": [
+          "Badgermole Cub",
+          "Practiced Offense"
+        ]
+      },
+      {
+        "deck": "Gruul Leyline Aggro",
+        "from": [
+          "R"
+        ],
+        "all": [
+          "Stadium Headliner",
+          "Might of the Meek"
+        ]
+      },
+      {
+        "deck": "Mono-White Token Control",
+        "from": [
+          "W"
+        ],
+        "all": [
+          "Caretaker's Talent",
+          "Overlord of the Mistmoors"
+        ]
+      },
+      {
+        "deck": "Simic Ouroboroid",
+        "from": [
+          "URG"
+        ],
+        "all": [
+          "Badgermole Cub",
+          "Into the Flood Maw"
+        ]
+      },
+      {
+        "deck": "Orzhov Control",
+        "from": [
+          "WB"
+        ],
+        "all": [
+          "The End",
+          "Ketramose, the New Dawn"
+        ]
+      },
+      {
+        "deck": "4c Control",
+        "from": [
+          "WURG"
+        ],
+        "all": [
+          "Disdainful Stroke",
+          "Lightning Helix"
+        ]
+      },
+      {
+        "deck": "Boros Tokens",
+        "from": [
+          "WR"
+        ],
+        "all": [
+          "Warleader's Call",
+          "Voice of Victory"
+        ]
+      },
+      {
+        "deck": "Esper Midrange",
+        "from": [
+          "WUB"
+        ],
+        "any": [
+          "Raffine, Scheming Seer"
+        ]
+      },
+      {
+        "deck": "Mardu Discard",
+        "from": [
+          "WBR"
+        ],
+        "any": [
+          "Cool but Rude"
+        ]
+      },
+      {
+        "deck": "Simic Ouroboroid",
+        "from": [
+          "UG"
+        ],
+        "all": [
+          "Nature's Rhythm",
+          "Into the Flood Maw"
+        ]
+      },
+      {
+        "deck": "Azorius Control",
+        "from": [
+          "WU"
+        ],
+        "all": [
+          "No More Lies",
+          "Sunfall"
+        ]
+      },
+      {
+        "deck": "Temur Control",
+        "from": [
+          "URG"
+        ],
+        "all": [
+          "Ill-Timed Explosion",
+          "Lithomantic Barrage"
+        ]
+      },
+      {
+        "deck": "Temur Floodcaller Combo",
+        "from": [
+          "URG"
+        ],
+        "any": [
+          "Enduring Vitality"
+        ]
+      },
+      {
+        "deck": "Dimir Midrange",
+        "from": [
+          "UB"
+        ],
+        "all": [
+          "Tishana's Tidebinder",
+          "Spyglass Siren"
+        ]
+      },
+      {
+        "deck": "4c Reanimator",
+        "from": [
+          "UBRG"
+        ],
+        "all": [
+          "Terror of the Peaks",
+          "Oblivious Bookworm"
+        ]
+      },
+      {
+        "deck": "Domain",
+        "from": [
+          "WUBG"
+        ],
+        "any": [
+          "Atraxa, Grand Unifier"
+        ]
+      },
+      {
+        "deck": "Azorius Soldiers",
+        "from": [
+          "WU"
+        ],
+        "any": [
+          "Zephyr Sentinel"
+        ]
+      },
+      {
+        "deck": "Orzhov Midrange",
+        "from": [
+          "WB"
+        ],
+        "all": [
+          "Duress",
+          "Legions to Ashes"
+        ]
+      },
+      {
+        "deck": "Izzet Cauldron",
+        "from": [
+          "UR"
+        ],
+        "any": [
+          "Proft's Eidetic Memory"
+        ]
+      },
+      {
+        "deck": "Dimir Excruciator",
+        "from": [
+          "UB"
+        ],
+        "all": [
+          "Doomsday Excruciator",
+          "Oildeep Gearhulk"
+        ]
+      },
+      {
+        "deck": "Boros Convoke",
+        "from": [
+          "WR"
+        ],
+        "any": [
+          "Voldaren Epicure"
+        ]
+      },
+      {
+        "deck": "Orzhov Self-Bounce",
+        "from": [
+          "WB"
+        ],
+        "all": [
+          "Momentum Breaker",
+          "Get Lost"
+        ]
+      },
+      {
+        "deck": "Dimir Draws",
+        "from": [
+          "UB"
+        ],
+        "all": [
+          "Proft's Eidetic Memory",
+          "Evangel of Synthesis"
+        ]
+      },
+      {
+        "deck": "Izzet Looting",
+        "from": [
+          "UR"
+        ],
+        "all": [
+          "Fear of Missing Out",
+          "Boomerang Basics"
+        ]
+      },
+      {
+        "deck": "Gruul Aggro",
+        "from": [
+          "RG"
+        ],
+        "all": [
+          "Questing Druid",
+          "Sentinel of the Nameless City"
+        ]
+      }
+    ],
+    "decks": {},
+    "rename": {}
   }
 }
